@@ -1,0 +1,32 @@
+{
+  "name": "ui-designer-portfolio",
+  "version": "1.0.0",
+  "description": "UI Designer Portfolio - Electron App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.portfolio.uidesigner",
+    "productName": "UI Designer Portfolio",
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "category": "public.app-category.productivity"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}

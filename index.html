@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self' 'unsafe-inline';">
+  <title>Portfolio — UI Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Noise texture overlay -->
+  <div class="noise"></div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">YH</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link" data-section="0">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="1">About</a></li>
+      <li><a href="#projects" class="nav-link" data-section="2">Work</a></li>
+      <li><a href="#contact" class="nav-link" data-section="3">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span class="status-text">Available for work</span>
+    </div>
+  </nav>
+
+  <!-- ─── HERO SECTION ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">UI / UX Designer</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line reveal-line">Crafting</span>
+        <span class="title-line reveal-line italic">Experiences</span>
+        <span class="title-line reveal-line">that <em>breathe.</em></span>
+      </h1>
+
+      <p class="hero-sub reveal-fade">
+        I'm <strong>Yashfa Haroon</strong> — a UI designer who believes every pixel
+        is a decision, every interaction a conversation.
+      </p>
+
+      <div class="hero-cta reveal-fade">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#about" class="btn btn-ghost">About Me</a>
+      </div>
+    </div>
+
+    <div class="hero-aside">
+      <div class="hero-portrait-wrapper reveal-fade">
+        <div class="portrait-placeholder">
+          <div class="portrait-initials">YH</div>
+          <div class="portrait-ring"></div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span class="scroll-line"></span>
+        <span class="scroll-label">Scroll</span>
+      </div>
+    </div>
+
+    <div class="hero-ticker">
+      <div class="ticker-inner">
+        <span>UI Design&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Interaction Design&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Prototyping&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Visual Systems&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Webflow&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Figma&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>UI Design&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Interaction Design&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Prototyping&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Visual Systems&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Webflow&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+        <span>Figma&nbsp;&nbsp;·&nbsp;&nbsp;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT SECTION ─── -->
+  <section class="about" id="about">
+    <div class="section-tag">
+      <span class="tag-num">01</span>
+      <span class="tag-label">About</span>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="section-title">
+          Designing with<br/><em>intention</em> &amp;<br/>curiosity.
+        </h2>
+        <div class="about-accent-bar"></div>
+      </div>
+
+      <div class="about-right">
+        <p class="about-body">
+          Hello! I'm a passionate UI designer with a deep love for creating
+          clean, intuitive, and visually compelling digital experiences. My
+          journey into design started with a fascination for how aesthetics
+          can shape human emotion and behavior.
+        </p>
+        <p class="about-body">
+          I aspire to work at the intersection of <span class="highlight">beauty and function</span> —
+          building interfaces that don't just look good, but feel natural and
+          delightful to use. My goal is to join a forward-thinking team where
+          I can grow as a designer, contribute meaningful work, and help shape
+          products that people genuinely love.
+        </p>
+
+        <div class="about-aspirations">
+          <div class="aspiration-item">
+            <span class="asp-icon">✦</span>
+            <div>
+              <h4>Design Systems</h4>
+              <p>Building scalable, consistent component libraries</p>
+            </div>
+          </div>
+          <div class="aspiration-item">
+            <span class="asp-icon">✦</span>
+            <div>
+              <h4>User Research</h4>
+              <p>Grounding every decision in real human insight</p>
+            </div>
+          </div>
+          <div class="aspiration-item">
+            <span class="asp-icon">✦</span>
+            <div>
+              <h4>Motion & Interaction</h4>
+              <p>Bringing interfaces to life through purposeful animation</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-row">
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">Webflow</span>
+          <span class="skill-tag">HTML/CSS</span>
+          <span class="skill-tag">Prototyping</span>
+          <span class="skill-tag">Typography</span>
+          <span class="skill-tag">Color Theory</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS SECTION ─── -->
+  <section class="projects" id="projects">
+    <div class="section-tag">
+      <span class="tag-num">02</span>
+      <span class="tag-label">Selected Work</span>
+    </div>
+
+    <div class="projects-header">
+      <h2 class="section-title">Projects &amp; <em>Explorations</em></h2>
+      <p class="projects-sub">A collection of UI work — from functional apps to visual experiments.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- Spotify Clone -->
+      <article class="project-card card-large" data-index="01">
+        <div class="card-inner">
+          <div class="card-visual spotify-visual">
+            <div class="mock-spotify">
+              <div class="ms-sidebar">
+                <div class="ms-logo">♫</div>
+                <div class="ms-nav-item active"></div>
+                <div class="ms-nav-item"></div>
+                <div class="ms-nav-item"></div>
+              </div>
+              <div class="ms-main">
+                <div class="ms-header"></div>
+                <div class="ms-cards">
+                  <div class="ms-card"></div>
+                  <div class="ms-card"></div>
+                  <div class="ms-card"></div>
+                </div>
+                <div class="ms-player">
+                  <div class="ms-progress">
+                    <div class="ms-bar"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-num">01</span>
+              <span class="card-type">Web App Clone</span>
+            </div>
+            <h3 class="card-title">Spotify Clone</h3>
+            <p class="card-desc">
+              A pixel-faithful recreation of Spotify's UI — complete with sidebar navigation,
+              music cards, and a player bar. Built to study complex layout systems and component architecture.
+            </p>
+            <div class="card-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="https://github.com/YashfaHaroon/Music-Streaming-Platform" target="_blank" class="card-link">
+              View on GitHub <span class="link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Calendar -->
+      <article class="project-card card-small" data-index="02">
+        <div class="card-inner">
+          <div class="card-visual calendar-visual">
+            <div class="mock-calendar">
+              <div class="mc-header">
+                <span class="mc-month">May 2025</span>
+                <div class="mc-arrows"><span>‹</span><span>›</span></div>
+              </div>
+              <div class="mc-days">
+                <span>S</span><span>M</span><span>T</span><span>W</span>
+                <span>T</span><span>F</span><span>S</span>
+              </div>
+              <div class="mc-grid">
+                <span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                <span>6</span><span>7</span><span>8</span><span class="mc-today">9</span><span>10</span><span>11</span><span>12</span>
+                <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+                <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-num">02</span>
+              <span class="card-type">UI Component</span>
+            </div>
+            <h3 class="card-title">Cute Calendar</h3>
+            <p class="card-desc">
+              A delightful, playful calendar UI with warm aesthetics,
+              smooth animations, and an emphasis on approachable design.
+            </p>
+            <div class="card-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="https://github.com/YashfaHaroon/Cute-Calendar-App" target="_blank" class="card-link">
+              View on GitHub <span class="link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Hospital Management -->
+      <article class="project-card card-small" data-index="03">
+        <div class="card-inner">
+          <div class="card-visual hospital-visual">
+            <div class="mock-dashboard">
+              <div class="mdb-topbar">
+                <div class="mdb-title">Hospital Dashboard</div>
+                <div class="mdb-dots"><span></span><span></span><span></span></div>
+              </div>
+              <div class="mdb-stats">
+                <div class="mdb-stat">
+                  <span class="mdb-val">124</span>
+                  <span class="mdb-lbl">Patients</span>
+                </div>
+                <div class="mdb-stat">
+                  <span class="mdb-val">38</span>
+                  <span class="mdb-lbl">Doctors</span>
+                </div>
+                <div class="mdb-stat highlight">
+                  <span class="mdb-val">12</span>
+                  <span class="mdb-lbl">Emergency</span>
+                </div>
+              </div>
+              <div class="mdb-bar-chart">
+                <div class="mdb-bar" style="height:60%"></div>
+                <div class="mdb-bar" style="height:80%"></div>
+                <div class="mdb-bar" style="height:45%"></div>
+                <div class="mdb-bar" style="height:90%"></div>
+                <div class="mdb-bar" style="height:70%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-num">03</span>
+              <span class="card-type">Management System</span>
+            </div>
+            <h3 class="card-title">Hospital Management</h3>
+            <p class="card-desc">
+              A comprehensive hospital management UI with patient records,
+              doctor scheduling, and an analytics dashboard.
+            </p>
+            <div class="card-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="https://github.com/YashfaHaroon/Hospital-Management-System" target="_blank" class="card-link">
+              View on GitHub <span class="link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Library Management -->
+      <article class="project-card card-medium" data-index="04">
+        <div class="card-inner">
+          <div class="card-visual library-visual">
+            <div class="mock-library">
+              <div class="ml-shelf">
+                <div class="ml-book b1"></div>
+                <div class="ml-book b2"></div>
+                <div class="ml-book b3"></div>
+                <div class="ml-book b4"></div>
+                <div class="ml-book b5"></div>
+                <div class="ml-book b6"></div>
+              </div>
+              <div class="ml-search">
+                <div class="ml-searchbar">
+                  <span class="ml-search-icon">⌕</span>
+                  <span class="ml-search-text">Search books...</span>
+                </div>
+              </div>
+              <div class="ml-list">
+                <div class="ml-item"><div class="ml-cover"></div><div class="ml-info"><div class="ml-ttl"></div><div class="ml-auth"></div></div><div class="ml-badge avail">In</div></div>
+                <div class="ml-item"><div class="ml-cover c2"></div><div class="ml-info"><div class="ml-ttl"></div><div class="ml-auth"></div></div><div class="ml-badge out">Out</div></div>
+                <div class="ml-item"><div class="ml-cover c3"></div><div class="ml-info"><div class="ml-ttl"></div><div class="ml-auth"></div></div><div class="ml-badge avail">In</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-num">04</span>
+              <span class="card-type">Management System</span>
+            </div>
+            <h3 class="card-title">Library Management</h3>
+            <p class="card-desc">
+              A clean, organized library management system featuring book cataloging,
+              member management, issue tracking, and a warm editorial aesthetic.
+            </p>
+            <div class="card-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="https://github.com/YashfaHaroon/Library-Management-System" target="_blank" class="card-link">
+              View on GitHub <span class="link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Webflow Site -->
+      <article class="project-card card-featured" data-index="05">
+        <div class="card-inner">
+          <div class="card-visual webflow-visual">
+            <div class="mock-webflow">
+              <div class="mwf-nav">
+                <div class="mwf-brand"></div>
+                <div class="mwf-links"><span></span><span></span><span></span></div>
+                <div class="mwf-cta"></div>
+              </div>
+              <div class="mwf-hero">
+                <div class="mwf-hero-text">
+                  <div class="mwf-h1"></div>
+                  <div class="mwf-h2"></div>
+                  <div class="mwf-p"></div>
+                </div>
+                <div class="mwf-hero-img"></div>
+              </div>
+              <div class="mwf-badge">
+                <span>🌐</span> Live on Webflow
+              </div>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-num">05</span>
+              <span class="card-type featured-type">Live · Webflow</span>
+            </div>
+            <h3 class="card-title">Webflow Website</h3>
+            <p class="card-desc">
+              A fully published, no-code website built in Webflow — showcasing responsive
+              design, CMS integration, and polished interactions. Live and accessible on the web.
+            </p>
+            <div class="card-tags">
+              <span>Webflow</span><span>No-Code</span><span>Responsive</span>
+            </div>
+            <div class="card-actions">
+              <a href="https://yashfas-test-site.webflow.io" target="_blank" class="card-link">
+                View Live Site <span class="link-arrow">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ─── CONTACT SECTION ─── -->
+  <section class="contact" id="contact">
+    <div class="section-tag">
+      <span class="tag-num">03</span>
+      <span class="tag-label">Contact</span>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-left">
+        <h2 class="section-title contact-title">
+          Let's create<br/><em>something</em><br/>together.
+        </h2>
+        <p class="contact-body">
+          I'm currently open to full-time UI/UX designer roles, freelance projects,
+          and design collaborations. If you like what you see, I'd love to hear from you.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:haroonyashfa2003@gmail.com" class="contact-link-item">
+            <span class="cli-icon">✉</span>
+            <span class="cli-text">haroonyashfa2003@gmail.com</span>
+            <span class="cli-arrow">→</span>
+          </a>
+          <a href="https://github.com/YashfaHaroon" target="_blank" class="contact-link-item">
+            <span class="cli-icon">⌘</span>
+            <span class="cli-text">github.com/YashfaHaroon</span>
+            <span class="cli-arrow">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/yashfa-haroon-b2863022a/" target="_blank" class="contact-link-item">
+            <span class="cli-icon">in</span>
+            <span class="cli-text">linkedin.com/in/yashfa-haroon-b2863022a/</span>
+            <span class="cli-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <div class="contact-form-wrapper">
+          <div class="form-field">
+            <label>Name</label>
+            <input type="text" placeholder="Your name" id="f-name"/>
+          </div>
+          <div class="form-field">
+            <label>Email</label>
+            <input type="email" placeholder="your@email.com" id="f-email"/>
+          </div>
+          <div class="form-field">
+            <label>Message</label>
+            <textarea placeholder="Tell me about your project or opportunity..." id="f-msg" rows="5"></textarea>
+          </div>
+          <button class="btn btn-send" id="sendBtn">
+            <span>Send Message</span>
+            <span class="send-arrow">→</span>
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">YN</span>
+      <span class="logo-bracket">]</span>
+      <span class="footer-copy">&nbsp;· Yashfa Haroon · UI Designer</span>
+    </div>
+    <div class="footer-right">
+      <span class="footer-copy">Crafted with care · 2025</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
